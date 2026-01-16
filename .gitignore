@@ -1,0 +1,118 @@
+# See http://help.github.com/ignore-files/ for more about ignoring files.
+z-Nest 通关秘籍
+# ====================
+# 构建产物
+# ====================
+.turbo
+dist
+dist.zip
+tmp
+/out-tsc
+local-dist
+single-dist
+stats.html
+
+# ====================
+# 依赖
+# ====================
+node_modules
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+
+# ====================
+# 文档
+# ====================
+# VitePress 文档站点
+**/.vitepress/cache
+**/.vitepress/dist
+apps/docs/api/**
+
+# TypeDoc 生成的 API 文档
+kit/kit/docs/
+kit/build/docs/
+
+# Storybook
+storybook-static/
+*storybook.log
+
+# ====================
+# 日志文件
+# ====================
+*.log
+logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+ormlogs.log
+testem.log
+
+# ====================
+# IDE & 编辑器
+# ====================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/tailwind.json
+
+# IntelliJ IDEA
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# 其他编辑器
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.local.*
+
+# ====================
+# 系统文件
+# ====================
+.DS_Store
+Thumbs.db
+
+# ====================
+# 临时文件
+# ====================
+*.tmp
+.temp
+/typings
+
+# ====================
+# 测试覆盖率
+# ====================
+/coverage
+cypress/videos/
+cypress/screenshots/
+
+# ====================
+# TypeScript
+# ====================
+*.tsbuildinfo
+
+# ====================
+# 其他
+# ====================
+/.sass-cache
+/connect.lock
+/libpeerconnection.log
+apps/dftconverter-ui/
+DftViewerOfflineTemplate.zip
+scene-export-template.html.zip
+acs/renderer/src/preset-config/config.js
+.trae
+.figma
+
+
